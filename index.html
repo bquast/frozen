@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ice Palace</title>
+<link rel="icon" href="data:,">
+<style>
+html, body { margin: 0; height: 100%; background: #070b24; color: #fff; font-family: system-ui, sans-serif; overflow: hidden; }
+canvas { display: block; }
+#ui { position: fixed; inset: 0; z-index: 2; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px;
+	background: radial-gradient(circle at 50% 38%, rgba(70, 110, 190, 0.9), rgba(20, 24, 70, 0.96) 55%, rgba(7, 11, 36, 0.98)); }
+h1 { font-size: 54px; margin: 0; letter-spacing: 2px; font-weight: 300; text-shadow: 0 0 24px #8fe6ff; }
+button { font-size: 30px; padding: 20px 48px; border-radius: 48px; border: 0; background: linear-gradient(#9fe4ff, #4f9fe8); color: #07163a; cursor: pointer; font-weight: 600; }
+button:disabled { opacity: 0.4; }
+#desk { font-size: 18px; padding: 10px 26px; background: #3a4f8a; color: #fff; font-weight: 400; }
+label { font-size: 20px; }
+#msg { opacity: 0.8; max-width: 80%; text-align: center; }
+.help { opacity: 0.65; font-size: 15px; max-width: 540px; text-align: center; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div id="ui">
+	<h1>❄ Ice Palace ❄</h1>
+	<button id="vr">Enter VR</button>
+	<label><input type="checkbox" id="music" checked> Music</label>
+	<button id="desk">Play on screen</button>
+	<div id="msg"></div>
+	<div class="help">Wave your hands (or the magic wands) and the ice palace grows. A pinch or the trigger also helps.<br>
+	VR controllers: left stick walks, right stick turns.<br>
+	Screen: hold the mouse button (or space) to wave, W A S D walks, mouse looks.<br>
+	Copilot: on the Mac push BE COPILOT and scan the QR code with the Quest. C on the Mac changes the view.</div>
+</div>
+<script src="three.min.js"></script>
+<script src="copilot.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
